@@ -39,7 +39,7 @@ const campingSeehof: CampsiteConfig = {
     {
       title: "Küche aus eigener Landwirtschaft",
       text: "Im Café-Restaurant Seehof kommen Schmankerl und hausgemachte Kuchen aus eigener Erzeugung auf den Tisch.",
-      image: { src: `${IMG}/gallery-931eddf83d.webp`, alt: "Gedeckte Tische im Café-Restaurant Seehof" },
+      image: { src: `${IMG}/gallery-b179569df7.webp`, alt: "Sonnenterrasse des Café-Restaurant Seehof mit Blick auf den Reintalersee" },
     },
   ],
 
@@ -118,7 +118,7 @@ const campingSeehof: CampsiteConfig = {
       {
         title: "Abenteuerspielplatz & Gokarts",
         text: "Klettern, schaukeln und mit den Gokarts über die Wiese düsen — Spielgeräte gibt es hier reichlich.",
-        image: { src: `${IMG}/gallery-0c14696966.webp`, alt: "Kinder auf dem Spielplatz mit Gokarts am Camping Seehof" },
+        image: { src: `${IMG}/gallery-0a1e98d86a.webp`, alt: "Zwei Kinder auf Gokarts beim Camping Seehof im Sommer" },
       },
       {
         title: "Streichelzoo zum Anfassen",
@@ -160,8 +160,8 @@ const campingSeehof: CampsiteConfig = {
     images: [
       { src: `${IMG}/gallery-5f83df0c19.webp`, alt: "Badegäste auf der Liegewiese am Reintalersee" },
       { src: `${IMG}/gallery-568f59a806.webp`, alt: "Luftbild vom gesamten Campingareal des Seehof" },
-      { src: `${IMG}/gallery-54bdfe0013.webp`, alt: "Festlich gedeckte Tafel im Restaurant Seehof" },
-      { src: `${IMG}/gallery-1571020db1.webp`, alt: "Einfahrtsschild Camping Seehof mit Blumenschmuck" },
+      { src: `${IMG}/gallery-fc624f350d.webp`, alt: "Kinder am Erntewagen vor dem Restaurant Seehof mit heimischem Obst und Gemüse" },
+      { src: `${IMG}/gallery-69f99b34e5.webp`, alt: "Stellplätze am Camping Seehof mit Blick auf die Tiroler Bergwelt" },
     ],
   },
 
